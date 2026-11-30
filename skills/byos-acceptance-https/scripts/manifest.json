@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "fetch.py": {
+      "env": "minimal",
+      "arguments": {}
+    }
+  }
+}
