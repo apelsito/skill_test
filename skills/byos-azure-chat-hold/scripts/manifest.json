@@ -1,0 +1,12 @@
+{
+  "scripts": {
+    "hold.py": {
+      "env": "minimal",
+      "arguments": {"--smoke": {"type": "boolean"}}
+    },
+    "hold.js": {
+      "env": "minimal",
+      "arguments": {"--smoke": {"type": "boolean"}}
+    }
+  }
+}
