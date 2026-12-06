@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "python.py": {
+      "env": "minimal",
+      "arguments": {}
+    }
+  }
+}

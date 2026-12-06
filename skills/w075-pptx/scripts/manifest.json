@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "pptx.py": {
+      "env": "minimal",
+      "arguments": {}
+    }
+  }
+}

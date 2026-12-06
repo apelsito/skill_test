@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "build.js": {
+      "env": "minimal",
+      "arguments": {}
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "bench.js": {
+      "env": "minimal",
+      "arguments": {}
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "scripts": {
+    "docx.py": {
+      "env": "minimal",
+      "arguments": {}
+    }
+  }
+}
