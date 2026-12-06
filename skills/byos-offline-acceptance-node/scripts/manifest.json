@@ -1,0 +1,13 @@
+{
+  "scripts": {
+    "emit.cjs": {
+      "env": "minimal",
+      "arguments": {
+        "--output": {
+          "type": "output_path",
+          "required": true
+        }
+      }
+    }
+  }
+}
