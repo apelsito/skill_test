@@ -1,0 +1,18 @@
+{
+  "scripts": {
+    "stress.sh": {
+      "env": "minimal",
+      "arguments": {
+        "--tier": {
+          "type": "enum",
+          "values": [
+            "light",
+            "medium",
+            "heavy"
+          ],
+          "required": true
+        }
+      }
+    }
+  }
+}
