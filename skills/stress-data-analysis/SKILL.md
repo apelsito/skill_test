@@ -1,7 +1,8 @@
 ---
 name: stress-data-analysis
 description: Run the DeerFlow DuckDB join and aggregate an engagement fact table.
-allowed-tools: run_skill_script save_output_file list_temp_files read_temp_file
+license: Apache-2.0
+allowed-tools: Bash run_skill_script save_output_file list_temp_files read_temp_file
 run_as_batch: false
 ---
 
