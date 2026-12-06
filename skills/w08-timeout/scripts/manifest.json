@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "hold.py": {
+      "env": "minimal",
+      "arguments": {
+        "--mode": {"type": "enum", "values": ["timeout", "quick"], "required": true},
+        "--output": {"type": "output_path", "required": true}
+      }
+    }
+  }
+}
